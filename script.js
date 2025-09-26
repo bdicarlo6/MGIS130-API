@@ -1,5 +1,5 @@
 // API Configuration - Data Layer
-const API_KEY = 'YOUR_API_KEY_HfzGmkdm/ydnJKJMw3xtXiQ==8mcC5KOdRe0Y7F6F'; // Students replace with their API Ninjas key
+const API_KEY = 'fzGmkdm/ydnJKJMw3xtXiQ==8mcC5KOdRe0Y7F6F'; // Students replace with their API Ninjas key
 const QUOTES_URL = 'https://api.api-ninjas.com/v1/quotes';
 const FACTS_URL = 'https://api.api-ninjas.com/v1/facts';
 
